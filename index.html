@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shehou Amadou Mustafa - Portfolio</title>
+
+    <!-- FontAwesome pour les icônes -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Police Poppins -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Feuille de style CSS externe -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+
+    <!-- SDK EmailJS -->
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"
+    ></script>
+  </head>
+  <body>
+    <!-- Navbar Blanche -->
+    <nav class="navbar">
+      <div class="logo">S.A.M.</div>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#experiences">Experiences</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#educations">Educations</a></li>
+        <li><a href="#contact">Contacts</a></li>
+      </ul>
+    </nav>
+
+    <div class="container">
+      <!-- Section Hero -->
+      <div class="hero-container" id="home">
+        <section class="hero-section">
+          <div class="hero-content">
+            <h2>HELLO, I'M</h2>
+            <h1>SHEHOU AMADOU MUSTAFA</h1>
+            <p class="subtitle">SOFTWARE ENGINEER</p>
+            <div class="hero-buttons">
+              <a href="#experiences" class="btn-hero">MY WORK</a>
+              <div class="hero-social-icons">
+                <a
+                  href="https://www.linkedin.com/in/amadou-mustafa-shehou-187969391"
+                  target="_blank"
+                  ><i class="fab fa-linkedin"></i
+                ></a>
+                <a href="https://github.com/Amadou500" target="_blank"
+                  ><i class="fab fa-github"></i
+                ></a>
+                <a href="mailto:shehouamadoumustafa@gmail.com"
+                  ><i class="fas fa-envelope"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="hero-image-placeholder">
+            <img src="assets/images/profile.jpg" alt="Shehou Amadou Mustafa" />
+          </div>
+        </section>
+      </div>
+
+      <!-- Contenu principal -->
+      <main class="portfolio-vertical">
+        <!-- About Me -->
+        <section id="about" class="section-block">
+          <div class="block-header"># About Me</div>
+          <div class="about-content">
+            <div class="about-text">
+              <p>
+                Developer with hands-on experience building application, from
+                requirements analysis to deployment. Skilled in UML modeling and
+                Agile/Scrum . AWS AI Practitioner certified, with AWS Cloud
+                Practitioner in progress, currently building toward a
+                Cloud/AI-focused career. Looking for an opportunity to grow,
+                contribute to real projects, and keep building solid technical
+                foundations.Curious and rigorous, I like to gain a deep
+                understanding before building, and I learn quickly when a
+                project pushes me out of my comfort zone.
+              </p>
+              <a href="assets/CVs/CV.pdf" target="_blank" class="btn-outline"
+                >MY RESUME</a
+              >
+            </div>
+
+            <div class="about-details">
+              <h3>Hi! I'm Shehou Amadou Mustafa</h3>
+              <p class="about-intro-text">
+                During these recent years rich in challenges, knowledge and
+                experiences, here is an overview of the skills I have acquired
+                as well as my various networks.
+              </p>
+
+              <div class="about-info">
+                <div class="about-info-item">
+                  <i class="fab fa-linkedin"></i>
+                  <span
+                    >LinkedIn:
+                    <a
+                      href="https://www.linkedin.com/in/amadou-mustafa-shehou-187969391"
+                      target="_blank"
+                      >Shehou Amadou Mustafa</a
+                    ></span
+                  >
+                </div>
+                <div class="about-info-item">
+                  <i class="fas fa-envelope"></i>
+                  <span
+                    >Email:
+                    <a href="mailto:shehouamadoumustafa@gmail.com"
+                      >shehouamadoumustafa@gmail.com</a
+                    ></span
+                  >
+                </div>
+                <div class="about-info-item">
+                  <i class="fas fa-map-marker-alt"></i>
+                  <span>Location: Douala, Cameroon</span>
+                </div>
+                <div class="about-info-item">
+                  <i class="fab fa-github"></i>
+                  <span
+                    >GitHub:
+                    <a href="https://github.com/Amadou500" target="_blank"
+                      >Amadou500</a
+                    ></span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="about-highlights-grid">
+              <h3>AWS / Cloud</h3>
+              <h3>React & Tailwind & Django</h3>
+              <h3>JavaScript & Node.js</h3>
+              <h3>AI / Generative AI</h3>
+            </div>
+          </div>
+        </section>
+
+        <!-- Experiences -->
+        <section id="experiences" class="section-block">
+          <div class="block-header"># My Experiences</div>
+          <div class="cards-grid">
+            <!-- Entreprise  -->
+            <div
+              class="exp-card"
+              data-logo="assets/images/PORO1OGROUPENTREPRISES.png"
+              data-title="Full Stack Developer — Internship at PORO10GROUPENTREPRISES SARL"
+              data-points="Needs analysis and complete UML modeling (use cases, class diagrams, sequence diagrams) for a real business application.|End-to-end design and development of a web application with Django, including authentication and role management (admin/user).|Implementation of a timestamped action traceability system (transaction history).|Data model design and MySQL integration via Django ORM.|Development of a responsive styled user interface with Tailwind CSS.|Selection and justification of software architecture (monolithic vs microservices comparison)."
+              data-tools="Python / Django|MySQL|Tailwind CSS|UML / Visual Paradigm|Git & GitHub|Postman"
+            >
+              <img
+                src="assets/images/PORO1OGROUPENTREPRISES.png"
+                alt="PORO1OGROUPENTREPRISES"
+              />
+              <div class="exp-card-overlay">
+                <i class="fas fa-plus"></i>
+              </div>
+            </div>
+
+            <!-- Entreprise -->
+            <div
+              class="exp-card"
+              data-logo="assets/images/uempire.png"
+              data-title="Full Stack Developer Intern"
+              data-points="Development of a custom and responsive employee management web application with javascript and Bootstrap.|Creation of management APIs necessary for the application with Express JS."
+              data-tools="Javascript|Node JS|Bootstrap|Express JS|Git & GitHub|SCRUM"
+            >
+              <img src="assets/images/uempire.png" alt="uempire" />
+              <div class="exp-card-overlay">
+                <i class="fas fa-plus"></i>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Certificates -->
+        <section id="certificates" class="section-block">
+          <div class="block-header"># My Certificates</div>
+          <div class="cert-single-container">
+            <div
+              class="cert-card-item"
+              id="cert-ai-practitioner"
+              data-badge="assets/images/AI practitionner.jpg "
+              data-title="AWS AI Practitioner"
+              data-issuer="Issued by: Amazon Web Services"
+              data-date="SEPTEMBER 01, 2026"
+              data-verify="https://www.credly.com/badges/7e80a4fa-80b2-4ecd-ba95-849f72517b97/public_url"
+            >
+              <img
+                src="assets/images/AI practitionner.jpg"
+                alt="AWS AI Practitioner Badge"
+              />
+              <div class="cert-card-overlay">
+                <i class="fas fa-plus btn-cert-details" title="Détails"></i>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="section-block">
+          <div class="block-header"># My Skills</div>
+          <div class="cards-grid">
+            <div class="card skill-card">
+              <i class="fas fa-code"></i>
+              <h4>Application Development</h4>
+            </div>
+            <div class="card skill-card">
+              <i class="fas fa-cloud"></i>
+              <h4>Cloud Computing</h4>
+            </div>
+            <div class="card skill-card">
+              <i class="fas fa-brain"></i>
+              <h4>Artificial Intelligence</h4>
+            </div>
+          </div>
+        </section>
+
+        <!-- Educations -->
+        <section id="educations" class="section-block">
+          <div class="block-header"># My Educations</div>
+          <div class="cards-grid">
+            <div class="card edu-card">
+              <i class="fas fa-graduation-cap edu-icon"></i>
+              <h4>COLLEGE DIPLOMA (DEC)</h4>
+              <p>Mobile Application Programming</p>
+              <small
+                >À <a href="https://myiuc.com/" target="_blank">IUC</a> /
+                <a href="https://ccnb.ca/" target="_blank">CCNB</a></small
+              >
+            </div>
+            <div class="card edu-card">
+              <i class="fas fa-graduation-cap edu-icon"></i>
+              <h4>BACHELOR</h4>
+              <p>Software Engineering / Cloud</p>
+              <small
+                >À
+                <a href="https://iut-douala.cm/" target="_blank">IUT</a></small
+              >
+            </div>
+          </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section-block">
+          <div class="block-header"># Contact Me</div>
+          <form class="contact-form" id="contact-form">
+            <div class="form-row">
+              <input type="text" name="user_name" placeholder="Name" required />
+              <input
+                type="email"
+                name="user_email"
+                placeholder="Email"
+                required
+              />
+            </div>
+            <textarea
+              name="message"
+              placeholder="Message"
+              rows="4"
+              required
+            ></textarea>
+            <button type="submit" class="btn-submit" id="btn-submit">
+              [SEND ME AN EMAIL]
+            </button>
+          </form>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="footer-brand">S.A.M.</div>
+        <p>Thank you for your profile opportunities.</p>
+        <div class="footer-links">
+          <a href="mailto:shehouamadoumustafa@gmail.com"
+            ><i class="fas fa-envelope"></i
+          ></a>
+          <a
+            href="https://www.linkedin.com/in/amadou-mustafa-shehou-187969391"
+            target="_blank"
+            ><i class="fab fa-linkedin"></i
+          ></a>
+          <a href="https://github.com/Amadou500" target="_blank"
+            ><i class="fab fa-github"></i
+          ></a>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Modal pour les Expériences -->
+    <div class="modal-overlay" id="exp-modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <img id="modal-logo" src="" alt="Logo" />
+          <h3 id="modal-title">Title</h3>
+          <h4 id="modal-subtitle">Main points I worked on</h4>
+        </div>
+        <div class="modal-body">
+          <ul id="modal-points"></ul>
+          <h5>Tools I became familiar with</h5>
+          <ul id="modal-tools"></ul>
+        </div>
+        <div class="modal-footer">
+          <button class="btn-modal-close" id="modal-close">OK</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal pour la Certification (Style Badge Credly) -->
+    <div class="modal-overlay" id="cert-modal">
+      <div class="badge-modal-card">
+        <img id="cert-modal-badge" src="" alt="Badge" />
+        <h3 id="cert-modal-title">AWS AI Practitioner</h3>
+        <p class="issuer" id="cert-modal-issuer">
+          Issued by: Amazon Web Services
+        </p>
+        <p class="issue-date" id="cert-modal-date">March 23, 2026</p>
+        <div class="badge-modal-buttons">
+          <a
+            href="#"
+            target="_blank"
+            class="btn-badge-verify"
+            id="cert-modal-verify"
+            >VERIFY BADGE</a
+          >
+          <button class="btn-badge-close" id="cert-modal-close">CLOSE</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fichier JS  -->
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
